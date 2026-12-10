@@ -458,7 +458,6 @@ p { text-wrap: pretty; }
 }
 
 .about-text p {
-    max-width: 60ch;
     color: var(--text-secondary);
     margin-bottom: 16px;
     font-size: 0.95rem;
@@ -1067,9 +1066,6 @@ p { text-wrap: pretty; }
 }
 
 .contact-single > p {
-    max-width: 60ch;
-    margin-left: auto;
-    margin-right: auto;
     color: var(--text-secondary);
     margin-bottom: 40px;
     font-size: 0.95rem;
@@ -1317,7 +1313,7 @@ footer {
     color: var(--text-secondary);
     font-size: 1rem;
     line-height: 1.8;
-    max-width: 62ch;
+    max-width: 760px;
     margin: -32px 0 48px;
 }
 
@@ -1424,7 +1420,7 @@ footer {
     margin-bottom: 8px;
 }
 .service-feature-content h3 { margin-bottom: 10px; }
-.service-feature-content p { margin-bottom: 16px; max-width: 62ch; }
+.service-feature-content p { margin-bottom: 16px; }
 
 /* ---- Work section background ---- */
 #work {
@@ -1520,7 +1516,6 @@ footer {
 }
 
 .timeline-content p {
-    max-width: 62ch;
     font-size: 0.9rem;
     color: var(--text-secondary);
     line-height: 1.7;
