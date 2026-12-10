@@ -32,7 +32,7 @@
     --border-light: #d6cbb8;
     --text-primary: #14211d;
     --text-secondary: #3c4944;
-    --text-muted: #66736d;
+    --text-muted: #5f6b66;
     --accent: #1e5b4d;
     --accent-hover: #15463b;
     --accent-glow: rgba(30, 91, 77, 0.08);
@@ -408,6 +408,7 @@ button:focus-visible {
 section { padding: 80px 0; }
 
 h1, h2, h3 { text-wrap: balance; }
+p { text-wrap: pretty; }
 
 .section-label {
     display: flex;
@@ -457,6 +458,7 @@ h1, h2, h3 { text-wrap: balance; }
 }
 
 .about-text p {
+    max-width: 60ch;
     color: var(--text-secondary);
     margin-bottom: 16px;
     font-size: 0.95rem;
@@ -1065,6 +1067,9 @@ h1, h2, h3 { text-wrap: balance; }
 }
 
 .contact-single > p {
+    max-width: 60ch;
+    margin-left: auto;
+    margin-right: auto;
     color: var(--text-secondary);
     margin-bottom: 40px;
     font-size: 0.95rem;
@@ -1312,7 +1317,7 @@ footer {
     color: var(--text-secondary);
     font-size: 1rem;
     line-height: 1.8;
-    max-width: 760px;
+    max-width: 62ch;
     margin: -32px 0 48px;
 }
 
@@ -1411,7 +1416,7 @@ footer {
 .service-feature-icon svg { width: 28px; height: 28px; }
 .service-feature-content { flex: 1; min-width: 0; }
 .service-feature-label {
-    font-size: 0.68rem;
+    font-size: 0.75rem;
     font-weight: 700;
     text-transform: uppercase;
     letter-spacing: 0.1em;
@@ -1419,7 +1424,7 @@ footer {
     margin-bottom: 8px;
 }
 .service-feature-content h3 { margin-bottom: 10px; }
-.service-feature-content p { margin-bottom: 16px; }
+.service-feature-content p { margin-bottom: 16px; max-width: 62ch; }
 
 /* ---- Work section background ---- */
 #work {
@@ -1515,6 +1520,7 @@ footer {
 }
 
 .timeline-content p {
+    max-width: 62ch;
     font-size: 0.9rem;
     color: var(--text-secondary);
     line-height: 1.7;
