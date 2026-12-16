@@ -1,0 +1,122 @@
+# Martin Davidsen
+
+> I am Martin Davidsen, an AI architect and software engineer in Stavanger, Norway, and the founder of Agentas AS.
+> I design, build and run LLM systems, full-stack software and industrial control software. This is my personal
+> site, https://martindavidsen.cc, one page in English and Norwegian.
+>
+> Norsk: Jeg er Martin Davidsen, KI-arkitekt og programvareingeniør i Stavanger og gründer av Agentas AS. Jeg
+> designer, bygger og drifter LLM-systemer, full-stack programvare og industriell styringsprogramvare.
+
+## Background
+
+I have been around technology for about fifteen years, and it started with my hands. I trained as an electrician,
+took a Bachelor's in Maritime Electrical Automation and spent years commissioning systems offshore. From the physical
+equipment I moved into the software that controls it (subsea production systems, offshore platforms and critical
+infrastructure), and from there into full-stack software and AI engineering. Today I design, build and operate
+LLM-driven systems and web applications end to end through my own company, Agentas AS.
+
+## What I do
+
+- Full-stack software: web applications end to end, with back-end services, data pipelines, APIs and front ends,
+  built and run in production. Go, Python, Node.js, React.
+- AI engineering: LLM-driven systems built and operated for real use, with agents, automation pipelines and
+  AI-augmented tooling. I use Claude Code daily as a core part of how I design and ship software.
+- Industrial automation: control software for critical systems, with PLC programming, operator screens (HMI/SCADA)
+  and the communication that ties field equipment to the systems above it. Siemens S7, TIA Portal, WinCC, OPC UA.
+- Infrastructure and DevOps: I run my own servers with containers, CI/CD, monitoring, layered security and rehearsed
+  backups.
+- Private and on-prem AI: I run open-weight language models on my own hardware, and bring the retrieval (RAG) and
+  agent patterns I use in the cloud fully on-premise, so sensitive data never leaves the building.
+
+## Experience
+
+- Agentas AS, founder. An AI-first software engineering consultancy, https://agentas.net. I ship software end to end
+  with an AI-augmented workflow built on Claude Code. Through Agentas Web, the company's website service, I design,
+  build and host sites for small businesses. I also hold AI courses for teams
+  (https://agentas.net/software-for/ai-courses/) and help software teams bring AI coding tools into how they work
+  (https://agentas.net/software-for/ai-for-software-teams/).
+- Siemens Energy, software lead for subsea control systems on the Symra and Hanz tie-ins (Ivar Aasen), delivered
+  through factory testing, on-site startup and into production. Along the way I built a tool that generates the
+  control-system software for new subsea wells automatically, cutting the build time per well from weeks to hours.
+  Case studies: https://agentas.net/projects/symra-subsea-tie-in/ and
+  https://agentas.net/projects/hanz-subsea-tie-in/
+- OneCo, automation and software engineer. Control software and operator screens for critical infrastructure: a
+  backup water-supply system for Norway's capital, and building automation for one of Norway's largest hospital
+  construction projects, Nye SUS in Stavanger. Case study: https://agentas.net/projects/e1-oslo-water-supply/
+- Siemens, automation engineer. Modernising and digitising control systems on the Valhall offshore platform.
+- Before that: a Bachelor's in Maritime Electrical Automation, certified electrician, and offshore commissioning and
+  startup work.
+
+## Things I have built and run myself
+
+Products:
+- [Agentas Consult](https://consult.agentas.net): AI-graded public tenders and priced offer drafts, a multi-tenant
+  SaaS platform, live since September 2026 and in pilot.
+- [Aurly](https://aurly.no): ranked trout lakes for all of Norway, a consumer map app that covers more than 267,000
+  lakes.
+
+Agentas Suite:
+- [Agentas Suite](https://agentas.net/projects/agentas-suite/): the 19 apps I run my company Agentas on, with an AI
+  assistant over them that drafts and proposes and asks before anything goes out. Through Agentas I build the same
+  for businesses.
+- [Mail service](https://agentas.net/projects/mail/): every company account and alias in one inbox. My AI assistant
+  can search, read and draft, but can never send.
+- [Notes](https://agentas.net/projects/note/): a notes app for the browser and Android that works offline, with
+  Norwegian dictation on my own server.
+- [Timesheet](https://agentas.net/projects/timesheet/): hours for the phone and the PC, with a day confirmed in one
+  tap.
+- [File cloud](https://agentas.net/projects/clouddrive/): my own file storage in Go and React, built around a
+  security model from day one.
+- [Web operations panel](https://agentas.net/projects/agentas-webops/): the internal panel that runs my website
+  business end to end.
+- [Bookkeeping](https://agentas.net/projects/agentas-books/): a locked-down service for my company's books, where
+  nothing is written without a passkey approval.
+- [Social media publishing](https://agentas.net/projects/agentas-social/): Claude drafts the posts, and each one is
+  approved word for word before it goes out.
+- [Expense control](https://agentas.net/projects/expenses/): bank lines sorted by AI and confirmed by a person.
+- [Game operations](https://agentas.net/projects/gameops/): the dashboard that keeps my game Dreadmark running day
+  to day.
+
+Automation, economy and tools:
+- [Driving log](https://agentas.net/projects/vehicle-telemetry/): an automatic driving log for business trips, with
+  a monthly mileage and reimbursement report.
+- [Building automation](https://agentas.net/projects/smart-home/): lighting, climate, presence, alerts and energy
+  monitoring for an office or a home.
+- [Algorithmic trading platform](https://agentas.net/projects/trading-platform/): a strategy engine with backtesting
+  and simulated execution, with no language model in the trade loop.
+- [Market analysis](https://agentas.net/projects/market-analysis/): a research platform that puts every candidate
+  signal through statistical tests before any number is trusted.
+- [Source monitoring](https://agentas.net/projects/watcher/): follows a set of sources and grades every new item
+  with an AI model that runs in a sandbox with no tools.
+- [Restaurant finder](https://agentas.net/projects/table-scout/): answers what is open now and where a table can be
+  booked.
+- [AssistKey](https://github.com/Defcons/assistkey): push-to-talk for Windows, open source.
+- [Cloud infrastructure](https://agentas.net/projects/private-cloud/): my own small cloud infrastructure for web
+  apps, automation and monitoring.
+
+Analytics platform:
+- [Analytics platform](https://conlogs.agentas.net): a free analytics platform for a player community, built and
+  operated single-handedly.
+- [Combat simulator](https://consims.agentas.net): a simulator written in Go, checked against real observed data.
+
+Apps and games:
+- [NoBS](https://nobs.agentas.net): a workout log with no account and no subscription, on Google Play.
+- [Apps for new parents](https://agentas.net/projects/baby-suite/): three offline-first web apps for the first
+  months with a baby.
+- [Dreadmark](https://dreadmark.agentas.net): a top-down isometric action-RPG in Unity 6, with a free demo on Steam.
+- [Frostkeeper](https://frostkeeper.agentas.net): a survival game in a frozen valley, in development in Unity 6.
+- [Vardra](https://agentas.net/projects/vardra/): a god game in pre-production, in Unity 6.
+
+Websites:
+- [Agentas Web](https://agentas.net/web/): a website service for local businesses and individuals, built and run by
+  me, the small-business arm of my company Agentas AS.
+
+Most repositories are private. I am happy to do a code walkthrough or a live demo for a serious conversation.
+
+## Contact
+
+- LinkedIn: https://linkedin.com/in/martin-davidsen-51425a111
+- GitHub: https://github.com/Defcons
+- E-mail: the address is on the page under Contact, https://martindavidsen.cc/#contact
+- I am open to interesting roles and conversations: software engineering, AI engineering, or anything at the
+  intersection of software and the physical world.

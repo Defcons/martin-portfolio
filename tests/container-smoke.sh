@@ -24,10 +24,38 @@ redirects_to() { # path expected-Location
   [ "$loc" = "$2" ] || fail "$base$1 redirects to '$loc', not '$2' (a Location with a host or ':$PORT' breaks behind the proxy)"
 }
 
-for path in / /privacy.html /styles.css /script.js /robots.txt /favicon.svg /fonts/inter-latin-var.woff2 /some/deep/route; do
+for path in / /privacy.html /styles.css /script.js /robots.txt /sitemap.xml /llms.txt /favicon.svg /fonts/inter-latin-var.woff2; do
   s="$(status "$path")"
   [ "$s" = 200 ] || fail "$base$path answers $s, not 200"
 done
+
+# An address with no file answers 404 with the site's own not-found page, never the front page with a 200. That holds
+# for a page path, a missing picture, a hidden file and the not-found page's own address.
+for path in /some/deep/route /nope.html /images/nope.webp /.git/config /404.html; do
+  s="$(status "$path")"
+  [ "$s" = 404 ] || fail "$base$path answers $s, not 404"
+  body="$(curl -s "$base$path")"
+  printf '%s\n' "$body" | grep -q '<title>Page not found' || fail "$base$path does not show the not-found page"
+done
+h="$(curl -s -o /dev/null -D - "$base/some/deep/route" | tr -d '\r')"
+if printf '%s\n' "$h" | grep -qi '^cache-control:.*immutable'; then fail "the not-found page is served immutable"; fi
+for want in 'x-content-type-options: nosniff' 'x-frame-options: sameorigin' 'referrer-policy: strict-origin-when-cross-origin'; do
+  printf '%s\n' "$h" | grep -qi "^$want\$" || fail "the not-found answer lacks '$want'"
+done
+
+# The sitemap is XML that lists the front page, and robots.txt points at it.
+h="$(curl -s -o /dev/null -D - "$base/sitemap.xml" | tr -d '\r')"
+printf '%s\n' "$h" | grep -qi '^content-type: text/xml' || fail "$base/sitemap.xml is not served as XML"
+body="$(curl -s "$base/sitemap.xml")"
+printf '%s\n' "$body" | grep -q '<loc>https://martindavidsen.cc/</loc>' || fail "the sitemap does not list the front page"
+body="$(curl -s "$base/robots.txt")"
+printf '%s\n' "$body" | grep -q '^Sitemap: https://martindavidsen.cc/sitemap.xml' || fail "robots.txt has no Sitemap line"
+
+# llms.txt is plain text and says it is UTF-8 (it holds Norwegian letters), not the front page's HTML.
+h="$(curl -s -o /dev/null -D - "$base/llms.txt" | tr -d '\r')"
+printf '%s\n' "$h" | grep -qi '^content-type: text/plain; charset=utf-8$' || fail "$base/llms.txt is not served as UTF-8 plain text"
+body="$(curl -s "$base/llms.txt")"
+printf '%s\n' "$body" | grep -q '^# Martin Davidsen' || fail "$base/llms.txt does not start with its heading"
 
 # Versioned assets, webp pictures included, get the long immutable cache; the HTML does not.
 # The headers are read whole first: with pipefail, grep -q quitting early can break tr's pipe and fail the check.
@@ -61,4 +89,4 @@ $C exec -T martin-portfolio grep -q '^CapBnd:[[:space:]]*0000000000000000$' /pro
 $C exec -T martin-portfolio grep -q '^NoNewPrivs:[[:space:]]*1$' /proc/1/status || fail "no-new-privileges is not set"
 if $C exec -T martin-portfolio sh -c 'touch /usr/share/nginx/html/written' 2>/dev/null; then fail "the files in the image are writable"; fi
 $C exec -T martin-portfolio sh -c 'touch /tmp/ok' || fail "/tmp is not writable"
-echo "container smoke: PASS (uid 101, read-only, caps dropped, page served, redirects stay relative)"
+echo "container smoke: PASS (uid 101, read-only, caps dropped, page served, unknown addresses 404, redirects stay relative)"
