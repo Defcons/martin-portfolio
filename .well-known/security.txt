@@ -1,0 +1,4 @@
+Contact: https://martindavidsen.cc/#contact
+Expires: 2027-12-01T00:00:00Z
+Preferred-Languages: no, en
+Canonical: https://martindavidsen.cc/.well-known/security.txt

@@ -24,7 +24,7 @@ redirects_to() { # path expected-Location
   [ "$loc" = "$2" ] || fail "$base$1 redirects to '$loc', not '$2' (a Location with a host or ':$PORT' breaks behind the proxy)"
 }
 
-for path in / /privacy.html /styles.css /script.js /robots.txt /sitemap.xml /llms.txt /favicon.svg /fonts/inter-latin-var.woff2; do
+for path in / /privacy.html /styles.css /script.js /robots.txt /sitemap.xml /llms.txt /.well-known/security.txt /favicon.svg /fonts/inter-latin-var.woff2; do
   s="$(status "$path")"
   [ "$s" = 200 ] || fail "$base$path answers $s, not 200"
 done

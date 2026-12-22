@@ -16,6 +16,7 @@ COPY privacy.html /usr/share/nginx/html/
 COPY 404.html /usr/share/nginx/html/
 COPY sitemap.xml /usr/share/nginx/html/
 COPY llms.txt /usr/share/nginx/html/
+COPY .well-known/ /usr/share/nginx/html/.well-known/
 COPY styles.css /usr/share/nginx/html/
 COPY script.js /usr/share/nginx/html/
 COPY robots.txt /usr/share/nginx/html/
