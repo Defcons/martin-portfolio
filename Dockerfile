@@ -1,4 +1,4 @@
-FROM nginxinc/nginx-unprivileged:alpine
+FROM nginx/nginx-unprivileged:alpine
 
 # Not root: this image runs nginx as uid 101 (pid file and temp paths in /tmp) and listens on 3040, the published host
 # port. Clearing the stock page needs root, so only that step runs as root; the compose file pins the user too.
